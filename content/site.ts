@@ -141,7 +141,7 @@ const VENUE_CARDS = {
 
 // ── RSVP & contact ──────────────────────────────────────────────────────────
 const RSVP = {
-  deadline: " January 8, 2027",
+  deadline: "January 8, 2027",
   coordinator: "{groom} / {bride}", // {groom} / {bride} → couple nicknames
   phone: "to be announced",
 }
@@ -170,7 +170,6 @@ const DRESS_CODE_PALETTE: AttireColor[] = [
   { name: "Light Blue", hex: "#BCD8F1" },
   { name: "Light Yellow", hex: "#FBE7A1" },
   { name: "Light Green", hex: "#C8D5A4" },
-  { name: "Black", hex: "#1E1E1E" },
 ];
 
 // Attire groups shown in the Details section (components/sections/details.tsx).
@@ -191,7 +190,6 @@ const ATTIRE = {
       { name: "Light Blue", hex: "#A6BEDD" },
       { name: "Off-White", hex: "#EDE3D3" },
       { name: "Navy Blue", hex: "#1F3A5F" },
-      { name: "Black", hex: "#1E1E1E" },
     ] as AttireColor[],
     ladies: {
       label: "Ladies",
@@ -222,7 +220,6 @@ const ATTIRE = {
           attire: "Off-White Barong Tagalog with Black Trousers and Blue Corsage",
           colors: [
             { name: "Off-White", hex: "#EDE3D3" },
-            { name: "Black", hex: "#1E1E1E" },
             { name: "Navy Blue", hex: "#1F3A5F" },
           ],
         },
@@ -231,7 +228,6 @@ const ATTIRE = {
           attire: "Off-White Barong Tagalog with Black Trousers and Yellow Corsage",
           colors: [
             { name: "Off-White", hex: "#EDE3D3" },
-            { name: "Black", hex: "#1E1E1E" },
             { name: "Yellow", hex: "#F7DE8F" },
           ],
         },
@@ -246,7 +242,6 @@ const ATTIRE = {
     palette: [
       { name: "Blue", hex: "#4E86B7" },
       { name: "Yellow", hex: "#F6D35B" },
-      { name: "Black", hex: "#1E1E1E" },
     ] as AttireColor[],
     ladies: {
       label: "Ladies",
@@ -281,7 +276,6 @@ const ATTIRE = {
       { name: "Blue", hex: "#7E9ED3" },
       { name: "Light Blue", hex: "#A9C6EC" },
       { name: "Off-White", hex: "#EDE3D3" },
-      { name: "Black", hex: "#1E1E1E" },
     ] as AttireColor[],
     ladies: {
       label: "Ladies",
@@ -312,7 +306,6 @@ const ATTIRE = {
           attire: "Off-White Barong Tagalog with Black Trousers and Yellow Corsage",
           colors: [
             { name: "Off-White", hex: "#EDE3D3" },
-            { name: "Black", hex: "#1E1E1E" },
             { name: "Yellow", hex: "#F0C04F" },
           ],
         },
@@ -321,7 +314,6 @@ const ATTIRE = {
           attire: "Off-White Barong Tagalog with Black Trousers and Blue Corsage",
           colors: [
             { name: "Off-White", hex: "#EDE3D3" },
-            { name: "Black", hex: "#1E1E1E" },
             { name: "Blue", hex: "#7E9ED3" },
           ],
         },
